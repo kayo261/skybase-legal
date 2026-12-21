@@ -3,6 +3,14 @@
   "note": "Consumed by the Skybase in-app update prompt (whatsNewFeed.ts). Entries NEWER than the installed update number are shown, so this must be regenerated every ship — a stale feed makes the prompt show nothing. Served at skybase.getlostadv.com/whatsnew.json.",
   "updates": [
     {
+      "update": 235,
+      "title": "Back button fixed on iOS 26 + new hills count",
+      "highlights": [
+        "Fixed the ‘‹ Back’ button that stopped responding on detail screens for iPhones on iOS 26 — tapping it now returns you as it should (the iOS update had broken the native button; the tap is now handled by the app)",
+        "A hill you launch from that isn’t in your sites list now counts toward your ‘Sites’ total and the site badges — shown as ‘Unnamed site’ with a map pin; flying the same new hill again doesn’t double-count"
+      ]
+    },
+    {
       "update": 234,
       "title": "Max climb agrees everywhere — and is recorded right",
       "highlights": [
