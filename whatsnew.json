@@ -3,6 +3,15 @@
   "note": "Consumed by the Skybase in-app update prompt (whatsNewFeed.ts). Entries NEWER than the installed update number are shown, so this must be regenerated every ship — a stale feed makes the prompt show nothing. Served at skybase.getlostadv.com/whatsnew.json.",
   "updates": [
     {
+      "update": 234,
+      "title": "Max climb agrees everywhere — and is recorded right",
+      "highlights": [
+        "The post-flight Debrief card used to show a lower ‘best climb’ than the flight summary for the same flight — now both show the same max climb, read from the barometer (the Debrief was showing a GPS-based thermal average)",
+        "New flights now save the correct sustained max climb (plus max altitude and distances), worked out from your recorded track — not the vario’s loudest instant",
+        "Older flights: Logbook → Fix or recover a flight → Recheck flight stats re-derives them all from their own tracks"
+      ]
+    },
+    {
       "update": 233,
       "title": "Edit a flight's time by hand",
       "highlights": [
